@@ -89,13 +89,13 @@ const server = createServer(async (req, res) => {
       const ratio = perPersonNight / Math.max(referencePerNight, 1);
       let verdict, eyebrow, description;
       if (ratio < 0.8) {
-        verdict = 'económico'; eyebrow = 'Tu presupuesto va bien';
+        verdict = 'barato'; eyebrow = 'Tu presupuesto va bien';
         description = 'Está por debajo de los precios publicados. Revisa hospedajes sencillos o considera una zona cercana.';
       } else if (ratio <= 1.2) {
-        verdict = 'equilibrado'; eyebrow = 'Dentro del rango de Puno';
+        verdict = 'normal'; eyebrow = 'Dentro del rango de Puno';
         description = 'Tu presupuesto se acerca a los precios publicados para este viaje.';
       } else {
-        verdict = 'elevado'; eyebrow = 'Tienes margen para elegir';
+        verdict = 'exceso'; eyebrow = 'Tienes margen para elegir';
         description = 'Tu presupuesto supera la referencia actual. Puedes comparar más comodidad o guardar un poco para disfrutar la fiesta.';
       }
       sendJson(res, 200, {

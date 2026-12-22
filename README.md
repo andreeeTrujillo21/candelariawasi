@@ -25,7 +25,7 @@ Abre <http://localhost:8080>. Docker Compose conserva SQLite en el volumen `cand
 ## Funciones
 
 - Presupuesto total de hospedaje, noches y viajeros.
-- Orientación de precio: económico, equilibrado o elevado, comparada con el precio promedio publicado para la capacidad elegida.
+- Orientación de precio: barato, normal o exceso, comparada con el precio promedio publicado para la capacidad elegida.
 - Alojamientos de referencia de demostración y anuncios guardados en SQLite.
 - Publicación de hospedaje con contacto opcional por WhatsApp.
 - Mapa incrustado de OpenStreetMap y enlaces de navegación.

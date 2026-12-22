@@ -62,7 +62,7 @@ plannerForm.addEventListener('submit', async event => {
     const result = await response.json();
     if (!response.ok) throw new Error(result.error || 'No pudimos calcular ese presupuesto.');
     plannerResult.className = `planner-result verdict-${result.verdict}`;
-    plannerResult.innerHTML = `<span class="result-icon">✳</span><div class="result-copy"><strong>${escapeHtml(result.eyebrow)}</strong><p>Tu presupuesto es <b>${escapeHtml(result.verdict)}</b>. ${escapeHtml(result.description)}</p><small>Referencia de ${Number(result.sampleCount)} hospedajes · viaje de ${Number(result.nights)} noches</small></div><span class="result-price">${money(result.reference)}<small>referencia total</small></span>`;
+    plannerResult.innerHTML = `<span class="result-icon">✳</span><div class="result-copy"><strong>${escapeHtml(result.eyebrow)}</strong><p>Clasificación: <b>${escapeHtml(result.verdict)}</b>. ${escapeHtml(result.description)}</p><small>Referencia de ${Number(result.sampleCount)} hospedajes · viaje de ${Number(result.nights)} noches</small></div><span class="result-price">${money(result.reference)}<small>referencia total</small></span>`;
     renderStays(budget, nights, guests);
     document.querySelector('#hospedajes').scrollIntoView({ behavior: 'smooth', block: 'start' });
   } catch (error) {
