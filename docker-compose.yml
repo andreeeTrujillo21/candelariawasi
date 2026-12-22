@@ -1,0 +1,15 @@
+services:
+  candelariawasi:
+    build: .
+    container_name: candelariawasi
+    ports:
+      - "8080:8080"
+    environment:
+      PORT: 8080
+      DATA_DIR: /app/data
+    volumes:
+      - candelariawasi-data:/app/data
+    restart: unless-stopped
+
+volumes:
+  candelariawasi-data:

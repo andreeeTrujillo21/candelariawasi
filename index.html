@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8f5ee">
+  <meta name="description" content="Planea tu viaje a la Festividad de la Virgen de la Candelaria en Puno. Compara precios, encuentra hospedaje y arma un presupuesto.">
+  <title>Candelaria Wasi — Puno se vive mejor</title>
+  <link rel="icon" href="/assets/candelaria-mini.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/styles.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <header class="site-header" id="inicio">
+    <a class="brand" href="#inicio" aria-label="Candelaria Wasi, inicio">
+      <img src="/assets/candelaria-mini.svg" alt="" width="43" height="43">
+      <span>candelaria<span class="brand-wasi">wasi</span><small>VIAJA A TU RITMO</small></span>
+    </a>
+    <nav class="desktop-nav" aria-label="Navegación principal">
+      <a href="#hospedajes">Hospedajes</a><a href="#mapa">Explorar Puno</a><a href="#como-funciona">Cómo funciona</a>
+    </nav>
+    <button class="button button-dark header-offer" data-open-host>Publica tu espacio <span>↗</span></button>
+  </header>
+
+  <main>
+    <section class="hero" aria-labelledby="hero-title">
+      <img class="hero-image" src="/assets/virgen-candelaria.png" alt="La Virgen de la Candelaria en procesión, frente a una iglesia histórica de Puno" fetchpriority="high">
+      <div class="hero-shade"></div>
+      <div class="hero-copy">
+        <div class="overline light-overline"><span></span> PUNO · FEBRERO · UNA FIESTA INOLVIDABLE</div>
+        <h1 id="hero-title">Puno se vive<br>con el <em>corazón.</em></h1>
+        <p>Encuentra dónde quedarte para la Candelaria. Tú pones el presupuesto, nosotros te acercamos a la fiesta.</p>
+        <a class="text-link hero-link" href="#hospedajes">Encuentra tu lugar <span>↓</span></a>
+      </div>
+      <div class="hero-note"><span class="note-sun">✳</span><span>Fe, danza y tradición<br><strong>en el altiplano</strong></span></div>
+      <div class="hero-stamp" aria-hidden="true"><span>VIVE</span><b>PUNO</b><span>FEBRERO · 2026</span></div>
+    </section>
+
+    <section class="planner-wrap" aria-label="Planifica tu viaje">
+      <form class="planner" id="planner-form">
+        <div class="planner-heading"><div><span class="eyebrow">TU VIAJE, A TU MANERA</span><h2>¿Con cuánto cuentas?</h2></div><span class="planner-star" aria-hidden="true">✳</span></div>
+        <div class="planner-fields">
+          <label class="field"><span>Presupuesto para alojamiento</span><div class="input-wrap"><b>S/</b><input id="budget" type="number" min="1" step="10" value="600" inputmode="decimal" aria-label="Presupuesto total en soles" required></div></label>
+          <label class="field"><span>¿Cuántas noches?</span><div class="input-wrap"><input id="nights" type="number" min="1" max="30" value="3" inputmode="numeric" required><small>noches</small></div></label>
+          <label class="field"><span>Personas que viajan</span><div class="input-wrap"><input id="guests" type="number" min="1" max="24" value="2" inputmode="numeric" required><small>viajeros</small></div></label>
+          <button class="button button-terracotta planner-submit" type="submit"><span>Encontrar mi lugar</span><b>↗</b></button>
+        </div>
+        <div class="planner-result" id="planner-result" aria-live="polite" hidden></div>
+      </form>
+    </section>
+
+    <section class="intro section-pad" id="como-funciona">
+      <div class="intro-text"><div class="overline"><span></span> VIAJA CON EL ALMA LIGERA</div><h2>La fiesta te llama.<br><em>Tu viaje ya está listo.</em></h2></div>
+      <p>La Candelaria llena Puno de música, color y visitantes. Aquí comparas precios, encuentras barrios cerca del centro y organizas tu presupuesto antes de llegar.</p>
+    </section>
+
+    <section class="stays-section section-pad" id="hospedajes">
+      <div class="section-heading"><div><div class="overline"><span></span> CERCA DEL PULSO DE LA FIESTA</div><h2>Un buen lugar para <em>volver a casa.</em></h2><p class="section-subtitle">Hospedajes para disfrutar Puno y descansar a tu manera.</p></div><button class="button button-outline" data-open-host>Ofrecer hospedaje <span>↗</span></button></div>
+      <div class="stay-grid" id="stay-grid" aria-live="polite"><div class="loading-card">Buscando rincones para ti…</div></div>
+      <p class="demo-note"><span>✳</span> Los espacios marcados “Referencia” son ejemplos para la demostración. Confirma precio y disponibilidad directamente con cada anfitrión.</p>
+    </section>
+
+    <section class="map-section" id="mapa">
+      <div class="map-copy"><div class="overline light-overline"><span></span> ENCUENTRA TU NORTE</div><h2>El corazón de Puno<br>queda <em>más cerca.</em></h2><p>Plaza, mercado, calles de fiesta y barrios tranquilos: explora la ciudad y elige el lugar que va contigo.</p><a class="button button-cream" href="https://www.openstreetmap.org/?mlat=-15.8402&mlon=-70.0219#map=14/-15.8402/-70.0219" target="_blank" rel="noopener">Abrir mapa de Puno ↗</a><div class="map-coordinates"><span>15°50'24.7"S</span><i>·</i><span>70°01'18.8"O</span></div></div>
+      <div class="map-frame"><iframe title="Mapa del centro de Puno y sus alrededores" src="https://www.openstreetmap.org/export/embed.html?bbox=-70.055%2C-15.88%2C-69.99%2C-15.80&layer=mapnik&marker=-15.8402%2C-70.0219" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe><a class="map-pin-label" href="https://www.openstreetmap.org/?mlat=-15.8402&mlon=-70.0219#map=16/-15.8402/-70.0219" target="_blank" rel="noopener"><span>✳</span> Plaza de Armas <b>↗</b></a></div>
+    </section>
+
+    <section class="mini-guide section-pad" id="minicandelaria">
+      <img class="mini-guide-art" src="/assets/candelaria-mini.svg" alt="Mini Candelaria, guía pixel art de la festividad">
+      <div class="mini-guide-copy"><div class="overline"><span></span> TU COMPAÑERA DE VIAJE</div><h2>Una ayudita con<br><em>mucho cariño.</em></h2><p>La Mini Candelaria sabe que la fiesta se disfruta mejor con un plan. Pregúntale por presupuesto, barrios o cómo prepararte.</p></div>
+      <div class="mini-chat"><div class="mini-chat-top"><span class="online-dot"></span><div><b>Mini Candelaria</b><small>Guía de viaje · Puno</small></div><span class="chat-sparkle">✳</span></div><div class="chat-bubble" id="guide-message">¡Hola, viajero! ✨ ¿En qué te ayudo para tu viaje a Puno?</div><div class="guide-options"><button type="button" data-tip="budget">Mi presupuesto</button><button type="button" data-tip="neighborhood">¿Dónde me alojo?</button><button type="button" data-tip="prepare">¿Qué llevo?</button></div></div>
+    </section>
+
+    <section class="host-cta"><span class="cta-sun" aria-hidden="true">✳</span><div><div class="overline light-overline"><span></span> PUNO RECIBE AL MUNDO</div><h2>Tu casa también<br>puede ser parte <em>de la fiesta.</em></h2></div><div class="cta-action"><p>Recibe viajeros, comparte tu hospitalidad y publica tu espacio en unos minutos.</p><button class="button button-cream" data-open-host>Publicar mi espacio <b>↗</b></button></div></section>
+  </main>
+
+  <footer class="site-footer"><a class="brand footer-brand" href="#inicio"><img src="/assets/candelaria-mini.svg" alt="" width="36" height="36"><span>candelaria<span class="brand-wasi">wasi</span><small>UN PUEBLO, UN CORAZÓN</small></span></a><p>Hecho con cariño en Puno, Perú. <span>✳</span></p><a href="#inicio">Volver arriba ↑</a></footer>
+
+  <dialog class="host-dialog" id="host-dialog" aria-labelledby="host-title"><form id="host-form" method="dialog"><button type="button" class="dialog-close" aria-label="Cerrar" data-close-host>×</button><div class="overline"><span></span> HAZLE ESPACIO A LA FIESTA</div><h2 id="host-title">Publica tu <em>hospedaje.</em></h2><p class="dialog-intro">Comparte tu espacio con los viajeros de la Candelaria. Los precios son por noche.</p><div class="host-fields"><label>Nombre del hospedaje<input name="title" maxlength="80" placeholder="Ej. Casa de la abuela" required></label><label>Barrio o zona<input name="zone" maxlength="50" placeholder="Ej. Centro histórico" required></label><label>Precio por noche <span class="input-wrap"><b>S/</b><input name="price" type="number" min="1" step="1" required placeholder="120"></span></label><label>Capacidad de personas<input name="capacity" type="number" min="1" max="24" value="2" required></label><label class="host-wide">Dirección o referencia<input name="address" maxlength="120" placeholder="A 3 cuadras de la Plaza de Armas" required></label><label>WhatsApp de contacto<input name="whatsapp" type="tel" inputmode="numeric" placeholder="51987654321"><small>Incluye código de país. Ejemplo Perú: 51.</small></label><label>Habitaciones<input name="bedrooms" type="number" min="1" max="20" value="1" required></label></div><div class="dialog-actions"><p>El anuncio quedará publicado en este sitio. Coordina los detalles con tu huésped por WhatsApp.</p><button type="submit" class="button button-terracotta">Publicar hospedaje <b>↗</b></button></div><p class="form-status" id="host-status" aria-live="polite"></p></form></dialog>
+</body>
+</html>
