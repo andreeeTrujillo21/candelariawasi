@@ -6,8 +6,17 @@ Web para planificar una visita a la Festividad de la Virgen de la Candelaria en 
 
 Requiere Node.js 24 o posterior. No usa dependencias externas.
 
+En Windows, instala Node.js LTS desde [nodejs.org](https://nodejs.org/en/download/), cierra y vuelve a abrir PowerShell, y ejecuta desde la carpeta del proyecto:
+
 ```powershell
-node server.mjs
+.\iniciar.ps1
+```
+
+También puedes ejecutar `node server.mjs` desde esta carpeta.
+
+```powershell
+Set-Location 'C:\Users\ASUS\OneDrive\Documents\ChatGPT\Aplicacion Candelaria'
+node .\server.mjs
 ```
 
 Abre <http://localhost:8080>.
